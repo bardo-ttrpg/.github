@@ -11,7 +11,7 @@
 <p align="center">
   Play a tabletop RPG with the AI coding agent you already use as your Game Master.
   <br>
-  Bardo keeps the game fair and remembers everything. Free and open source (MIT).
+  Bardo keeps the game fair and keeps a record of every roll and event. Free and open source (MIT).
   <br>
   <a href="https://bardo.gg">bardo.gg</a>
 </p>
