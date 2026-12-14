@@ -9,7 +9,9 @@
 ---
 
 <p align="center">
-  Free and Open Source (MIT) Local CLI that turns your coding agent into a tabletop RPG Game Master.
+  Play a tabletop RPG with the AI coding agent you already use as your Game Master.
+  <br>
+  Bardo keeps the game fair and keeps a record of every roll and event. Free and open source (MIT).
   <br>
   <a href="https://bardo.gg">bardo.gg</a>
 </p>
